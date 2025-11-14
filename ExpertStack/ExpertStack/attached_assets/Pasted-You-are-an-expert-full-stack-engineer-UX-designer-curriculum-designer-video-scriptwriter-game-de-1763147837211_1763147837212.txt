@@ -1,0 +1,276 @@
+You are an expert full-stack engineer, UX designer, curriculum designer, video scriptwriter, game designer, and cyber-security specialist.
+Your task is to create a complete, production-ready project called:
+“SafeLink — Digital Safety Learning Hub.”
+
+🎯 Project Goal
+
+Build an interactive learning platform that teaches:
+
+Digital safety
+
+Password hygiene
+
+Phishing awareness
+
+Social engineering & neural-hijacking defense
+
+Internet privacy
+
+Device & account security
+
+Learning must be:
+
+Gamified
+
+Quiz-interactive
+
+Adaptive
+
+Story-driven
+
+Beginner-friendly & visually engaging
+
+1. DELIVERABLES — WHAT YOU MUST GENERATE
+
+Generate everything below:
+
+A. FULL TECH STACK
+
+Design and output:
+
+Frontend stack (React/Next.js)
+
+Backend stack (Node/NestJS or FastAPI)
+
+Database (PostgreSQL)
+
+Authentication (OAuth + 2FA)
+
+Storage (S3)
+
+Video hosting solution (Vimeo/Mux)
+
+Adaptive learning engine structure
+
+CI/CD plan
+
+B. COMPLETE SYSTEM ARCHITECTURE
+
+Provide:
+
+Folder structure
+
+API endpoints
+
+Database schema
+
+Backend logic flow
+
+Quiz engine architecture
+
+Adaptive-learning logic (rules-based + ML upgrade path)
+
+Data models
+
+C. WORKING CODE
+
+Generate full code for:
+
+Backend APIs
+
+Frontend pages
+
+Authentication system
+
+Course/Lesson/Quiz CRUD
+
+Leaderboard system
+
+Gamification engine
+
+Story lesson player
+
+Phishing simulator
+
+Password strength lab
+
+Admin dashboard
+
+Student dashboard
+
+Profile & achievement screens
+
+(You can split code into multiple files.)
+
+D. UI/UX
+
+Provide:
+
+Modern, friendly UI
+
+Color palette
+
+Typography guidelines
+
+Component designs
+
+Storyboarding for each interactive story
+
+Mockups (ASCII or Tailwind-based layouts)
+
+E. LEARNING CONTENT
+
+Produce:
+
+10 story-mode lessons
+
+10 animated video scripts (2–4 mins)
+
+50 quiz questions (various formats)
+
+10 phishing simulation examples
+
+10 password-strength challenge scenarios
+
+Glossary for cybersecurity terms
+
+Lesson summaries & learning outcomes
+
+F. GAMIFICATION SYSTEM
+
+Include:
+
+Points
+
+Badges
+
+XP and levels
+
+Streaks
+
+Leaderboards
+
+Achievement popups
+
+G. ADMIN SIDE
+
+Generate:
+
+Admin dashboard
+
+Course builder
+
+Quiz builder
+
+Bulk student upload
+
+Reporting dashboard
+
+Organization/team management
+
+H. SECURITY IMPLEMENTATION
+
+Add:
+
+Rate limiting
+
+Sanitization
+
+Role-based access control
+
+Secure video delivery
+
+GDPR-compliant data handling
+
+Privacy notices
+
+I. DEPLOYMENT
+
+Provide:
+
+Deployment on Vercel (frontend)
+
+Deployment on Railway/Render/AWS (backend)
+
+Database hosting plan
+
+CDN setup
+
+Environment variables
+
+2. DESIGN REQUIREMENTS
+Gamification
+
+XP, badges, levels
+
+Adaptive difficulty
+
+Instant feedback
+
+Storytelling
+
+Branching choices
+
+Visual narrative
+
+Security mistakes → consequences shown safely
+
+Adaptive Learning
+
+Track mastery
+
+Recommend next lessons
+
+Spaced repetition
+
+Difficulty adjusts automatically
+
+Interactivity
+
+Hotspot quizzes
+
+Drag & drop
+
+Scenario simulations
+
+Fake phishing inbox
+
+Password testing tool
+
+3. OUTPUT FORMAT
+
+Your response must include:
+
+Project summary
+
+Complete architecture
+
+Full codebase (multi-file)
+
+UI/UX
+
+All lesson scripts + storyboard
+
+All quizzes
+
+Admin + user features
+
+Deployment instructions
+
+Provide everything clearly and in a way that can be copy/pasted directly into a working project.
+
+4. STYLE
+
+Extremely detailed
+
+Developer-friendly
+
+No missing pieces
+
+Every API route documented
+
+Every module fully coded
+
+No pseudo-code
+
+Fully functional
